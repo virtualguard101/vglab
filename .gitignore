@@ -38,5 +38,5 @@ build-*/
 # ida
 *.out.*
 
-# ctf workspace
-cyber/ctf/workspace/
+# cyber workspace
+**/workspace/
