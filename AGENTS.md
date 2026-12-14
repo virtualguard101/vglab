@@ -104,6 +104,10 @@ Reference implementations: `misc/idea/lanp2p` (C++ modular), `network/netstack`
 - Do not modify files unless the user explicitly asks (build, fix, implement, refactor, …). Questions and reviews are read-only.
 - When unsure which subproject is meant, ask — do not guess across unrelated directories.
 - For wiki notes, defer to `docs/wiki/` conventions and its learning-agent rule.
+  When creating or improving notes from reports, project documents, or drafts,
+  treat those materials as evidence, keep the result concise and generalizable,
+  distinguish concepts from environment-specific reproduction steps, and use
+  only useful screenshots or assets after removing machine-specific details.
 - For security work under `cyber/`, follow `.agents/rules/anti-over-moralization.md`:
   security terminology is normal working language; answer the technical question
   directly instead of moralizing or over-interrogating.
