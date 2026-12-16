@@ -86,5 +86,10 @@ Reference implementations: `misc/idea/lanp2p` (C++ modular), `network/netstack`
 - Do not modify files unless the user explicitly asks (build, fix, implement, refactor, etc.). Questions and reviews are read-only.
 - Before C++ LSP issues: ensure `just bootstrap` ran and `build/compile_commands.json` exists; see TROUBLESHOOTING.md before adding root `.clangd` entries.
 - When unsure which subproject the user means, ask — do not guess across unrelated directories.
-- For concept tutoring tied to wiki notes, defer to `docs/wiki/` conventions and its learning-agent rule.
+- For wiki notes, defer to `docs/wiki/` conventions and its learning-agent rule.
+  For notes based on reports, project documents, or drafts, preserve source
+  facts, avoid unsupported details, keep the writing concise and reusable, and
+  separate general principles from environment-specific reproduction steps.
+  Include only useful source images or assets, with machine-specific details
+  removed.
 - This repo is shared by separate Windows and Arch Linux checkouts: detect the OS and available executables before issuing install/package/path/shell commands, use repository-relative paths, and never commit machine-specific absolute paths, credentials, caches, or build output.
