@@ -1,8 +1,9 @@
 alias s := sync
 alias ds := deinit-submodule
 
+# Fast-forward submodules to remote tips without local merge commits.
 sync:
-    git submodule update --remote --merge
+    python scripts/sync_submodules.py
 
 bootstrap:
     git submodule update --init --recursive
