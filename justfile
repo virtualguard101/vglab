@@ -1,5 +1,11 @@
+alias u := update
 alias s := sync
 alias ds := deinit-submodule
+
+update msg:
+    git add .
+    git commit -m "{{ msg }}"
+    git push
 
 # Fast-forward submodules to remote tips without local merge commits.
 sync:
