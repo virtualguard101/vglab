@@ -38,5 +38,5 @@ build-*/
 # ida
 *.out.*
 
-# cyber workspace
+# workspace of each sub labs
 **/workspace/
